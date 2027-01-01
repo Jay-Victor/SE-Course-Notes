@@ -1,5 +1,9 @@
 # SE-Course-Notes
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![Tag](https://img.shields.io/github/v/tag/Jay-Victor/SE-Course-Notes?label=tag&color=blue)](https://github.com/Jay-Victor/SE-Course-Notes/tags)
+[![Last commit](https://img.shields.io/github/last-commit/Jay-Victor/SE-Course-Notes?color=green)](https://github.com/Jay-Victor/SE-Course-Notes/commits/main)
+
 > 软件工程专业课程学习资料整理 · 个人复习用的知识点笔记
 
 本仓库收录本人课程学习期间整理的知识点笔记。每门课都提供 **Markdown / HTML / PDF** 三种格式，分别对应在线阅读、离线阅读与打印三种使用场景。
