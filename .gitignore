@@ -5,6 +5,8 @@ desktop.ini
 *.tmp
 *.swp
 *~
+# 本地协作约定文件，只在本机使用，不上传
+AGENTS.md
 node_modules/
 .vscode/
 .idea/
