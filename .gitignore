@@ -1,0 +1,11 @@
+# 系统与编辑器产生的临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.swp
+*~
+node_modules/
+.vscode/
+.idea/
+.obsidian/
